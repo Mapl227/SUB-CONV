@@ -1,0 +1,35 @@
+name: sync onskr nodes and convert
+on:
+  # 定时：UTC 每 6 小时跑一次，按需改 cron
+  schedule:
+    - cron: '0 */6 * * *'
+  # 网页手动点 Run workflow 测试
+  workflow_dispatch:
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout my repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.PAT || github.token }}
+
+      - name: download upstream nodes.txt
+        run: |
+          curl -L -o nodes.txt "https://raw.githubusercontent.com/Alex0510/onskr/refs/heads/main/output/nodes.txt"
+
+      - name: run subconverter docker to clash yaml
+        run: |
+          docker run --rm -v "$PWD:/work" tindy2013/subconverter:latest \
+            bash -c "cd /work && \
+              ./subconverter -g clash -i nodes.txt -o clash.yaml"
+
+      - name: git commit & push
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add clash.yaml nodes.txt
+          git commit -m "auto update from onskr nodes" || echo "no change"
+          git push
