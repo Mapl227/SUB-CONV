@@ -1,3 +1,5 @@
+mode: rule
+proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 香港-A | VLESS · 剩7G
