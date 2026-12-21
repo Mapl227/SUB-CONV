@@ -1,3 +1,4 @@
+
 mode: rule
 proxies:
 - client-fingerprint: safari
