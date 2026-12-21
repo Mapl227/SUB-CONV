@@ -1,99 +1,547 @@
-- client-fingerprint: chrome
+mode: rule
+proxies:
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 香港-A | VLESS · 剩7G
+  name: 🇸🇬AWS新加坡05 | 电信移动联通推荐
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8iu08S8N0UWJQuKouw7qIaqQxZUp2bXfonzEVVBN1SI
-    short-id: d996de10
-  server: 120.25.170.107
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66a462e9-4eea-4272-97dd-c66df1377173
-- name: 香港入口
-  network: tcp
-  port: 443
-  server: 68.64.180.69
-  servername: 68.64.180.69
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8303a63b-b032-4ac7-8e4c-1a1a1d410883
-- name: Azure_TCP_2082_Backup
-  network: tcp
-  port: 2082
-  server: 85.211.180.123
-  tls: false
-  type: vless
-  udp: true
-  uuid: bc26830c-4ef2-44a4-a929-d7ab0ad633ee
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: tokyo-reality
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: s14PxVcIpyPxQ4O_V3kHDXAxUUhPtPPIm0ktKPtK6Cw
-    short-id: 1b635cc1711f5a38
-  server: 20.243.210.60
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5180ad65-f973-4955-a5c3-881cd187d8aa
-- alpn:
-  - h3
-  name: Smart Routing
-  password: 2dc2ce6b6a9741ceaa2041a8934baa6048f182578cf661a7
-  port: 443
-  server: proxy.tonyaeth.top
+    public-key: iusZvFfHH5OJ6sAPFF6e7Km9WP0nmWfjXXfhTQuSR24
+    short-id: 8b6e932c
+  server: pq.aws67.yydjc.top
+  servername: updates.cdn-apple.com
   skip-cert-verify: false
-  sni: proxy.tonyaeth.top
-  type: hysteria2
-- name: Azure-KR-Hysteria2
-  password: 985dbbb0cd78a7171bbdf129ccebb79d
-  port: 443
-  server: 4.230.29.162
-  skip-cert-verify: true
-  sni: www.samsung.com
-  type: hysteria2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 美西-Hy2-IPv4 (电信联通)
-  password: cbqd5kfenXMJ1Rol
-  port: 443
-  server: 198.44.84.50
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美西-VLESS-IPv4 (电信联通)
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: avFlvYlvO78WCYqCOKfGMIMrJztGHyBGIk7NAe0R-04
-    short-id: ''
-  server: 198.44.84.50
-  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
-- alpn:
-  - h3
-  name: US DMIT WARP
-  password: c832afa654c5468d9a3242b31251e668c1cc22ee10b9676f
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本01 | 电信移动联通推荐
+  network: tcp
   port: 443
-  server: proxy.tonyaeth.top
+  reality-opts:
+    public-key: ybBxu1pW3O9Me954LCDfXgHW6lIYepAbnla82yaZ5HE
+    short-id: 6a1faecb
+  server: pq.aws48.yydjc.top
+  servername: iosapps.itunes.apple.com
   skip-cert-verify: false
-  sni: proxy.tonyaeth.top
-  type: hysteria2
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  name: 🇯🇵日本东京01-0.1倍 | 电信联通推荐
+  network: ws
+  port: 443
+  server: unamecf.xn--ghqu5fm27b67w.com
+  servername: ujp1.xn--ghqu5fm27b67w.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+  ws-opts:
+    headers:
+      Host: ujp1.xn--ghqu5fm27b67w.com
+    path: /pq/jp1
+- client-fingerprint: chrome
+  name: 🌐 NODE176-JP-CDN-电信联通优选
+  network: ws
+  port: 443
+  server: rjp.cfwong.website
+  servername: node176.wynhub.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3780d43-dc48-4e14-9f68-e39de8566b8d
+  ws-opts:
+    headers:
+      Host: node176.wynhub.com
+    path: /cdn-ws-path
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬AWS新加坡02 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: xjWkdgeetCnB1-kHqwVnAaSUqg4qK9TFWQlamW8FSRI
+    short-id: e2e15173
+  server: pq.aws64.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬AWS新加坡01 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mnshlVo5tkzYbmEB9xrgmUHwYETnXLAjjlGAssqaDGI
+    short-id: 436299c6
+  server: pq.aws63.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: chrome
+  name: 🌐 NODE176-JP-CDN-移动优选-01
+  network: ws
+  port: 2053
+  server: 23.227.38.65
+  servername: node176.wynhub.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3780d43-dc48-4e14-9f68-e39de8566b8d
+  ws-opts:
+    headers:
+      Host: node176.wynhub.com
+    path: /cdn-ws-path
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬AWS新加坡04 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: OmGeSOsHQMl3Rm6G3SzYjmZvgFYBF489vxfbBCNDWjw
+    short-id: 289c74e0
+  server: pq.aws66.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本02 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zMagqZuHMMpbYO2aciR2tBAjzBVLeXe0N205r4YCY14
+    short-id: 1a92a625
+  server: pq.aws49.yydjc.top
+  servername: cdn-dynmedia-1.microsoft.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇭🇰香港高速03|BGP|CMCU
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dNCF6GG0IhIPSkAAi242CbwYhhcU0myUbUtthPF7T3w
+    short-id: 74cd35ed
+  server: aws-link44.777238.xyz
+  servername: iosapps.itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本03 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pR8CV43xvSgvzSXPVLCVomjw-yZvNyqU32kietO2pEc
+    short-id: a6115a2c
+  server: pq.aws50.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本04 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FrLhPuCVfzdM5rppzxHXQ5BZSGf1YHrXgo-cCtecGSo
+    short-id: f3b38af2
+  server: pq.aws51.yydjc.top
+  servername: cdn-dynmedia-1.microsoft.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬新加坡高速01|BGP|CTCUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: GOW4AJ0lQWv0pYrr7n-9-41kqRIFLeTqIH4nZnDxFhk
+    short-id: 1a5efc71
+  server: aws-link46.777238.xyz
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本05 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FrLhPuCVfzdM5rppzxHXQ5BZSGf1YHrXgo-cCtecGSo
+    short-id: f3b38af2
+  server: pq.aws52.yydjc.top
+  servername: cdn-dynmedia-1.microsoft.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬新加坡高速02|BGP|CTCUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kb_IUSoBLVsbyRJxMw4mN4uvgJc8BvYsQJ6TFsfekVc
+    short-id: 4f6a4e1a
+  server: aws-link47.777238.xyz
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本06 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pR8CV43xvSgvzSXPVLCVomjw-yZvNyqU32kietO2pEc
+    short-id: a6115a2c
+  server: pq.aws53.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬新加坡高速03|BGP|CTCUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: K-oG49WFTEDnzi89iTYIKopaRl9xNstxg7B5hpaEL3o
+    short-id: bbb480e3
+  server: aws-link48.777238.xyz
+  servername: iosapps.itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本07 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ePEdL0MQGHT0BGkhSprooNXTYHgp_mdaxEaOkGTKO3k
+    short-id: 195c371d
+  server: pq.aws54.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇸🇬新加坡高速04|BGP|CTCUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 4-uuM1A8Uzdq79uLmU69HB4vwlaHMiRujfRWoqGu6B4
+    short-id: 75492bc3
+  server: aws-link49.777238.xyz
+  servername: iosapps.itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本08 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Zzn7SxtTRMANwRwOvn87ZpNQ8zjjzcKOznE_sG_7UQU
+    short-id: 6b584a0d
+  server: pq.aws55.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: chrome
+  name: SG-移动专用-WS8443
+  network: ws
+  port: 8443
+  server: 103.192.178.249
+  servername: www.bing.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c3e91b-6f52-4d08-b3a7-5e1c9d2f8b04
+  ws-opts:
+    headers:
+      Host: 103.192.178.249
+    path: /ws
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞03 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -Cc9Wduo_L3TI70LPHFamFOaQer2Lzzux-vwAVDn5ns
+    short-id: f0dc50e8
+  server: pq.us03.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本09 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: scnmyqQqGfHXAG9Ihe-bzs1xvqwQlMhCc87zJdIzPTs
+    short-id: 2edcfbb7
+  server: pq.aws56.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞04 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 20zgmuoZYL5ngyWwzwJSaNpfaRAOhX2UdND6RVVswm0
+    short-id: 71c05500
+  server: pq.us04.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇯🇵AWS日本10 | 电信移动联通推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KeIvEyXB-ftboKdIoaSDyUKJPQpmcZiVaqY2JndkX08
+    short-id: 55fbcc37
+  server: pq.aws57.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞02 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: AzQlCUikY30iQK5pgK2nW_AiYJkvi2Lm5rDjWGHvzUo
+    short-id: 182dc224
+  server: pq.us02.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵日本高速01|BGP|CUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TWF7tXVtzcLZ64cs6T7Su4w9Y4aFqVdS9uO85Ik0iFY
+    short-id: 3809b038
+  server: aws-link52.777238.xyz
+  servername: download-porter.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞06 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: GRpUsIrhrxRKshbSbWFs1YmTyWzhTQXjAyjpRIFo1zs
+    short-id: beadc711
+  server: pq.us06.yydjc.top
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵日本高速02|BGP|CUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: RAw8l9jnxai7Ghkqo6lmlfEsqdA1AETTomqgFy1D1QI
+    short-id: 103b2262
+  server: aws-link53.777238.xyz
+  servername: download-porter.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞01 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: XpaYw0-hwSPxgV8K-WUbEaxbAwxjYVpDkDGOMONwUiA
+    short-id: 79f44f5c
+  server: pq.us01.yydjc.top
+  servername: updates.cdn-apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵日本高速03|BGP|CUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LIgzxcOF88Tx4UzXmo0b4ZofpzphO92AXe3OJDOCJlk
+    short-id: 0beaf771
+  server: aws-link54.777238.xyz
+  servername: download-porter.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞05 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ptYLYuVba16lu-OtadiE8Wd-cGHHVZh0XkxVUqrhmDE
+    short-id: 2546d239
+  server: pq.us05.yydjc.top
+  servername: www.mi.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵日本高速04|BGP|CUCM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: yyQbM9GZ7Ah1Vt8ZdZw1KN0BBqc4JgacjOCKlPJiDhc
+    short-id: c8edb30d
+  server: aws-link55.777238.xyz
+  servername: download-porter.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1f89195-ba01-4aa9-8c99-f812b290de00
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 台湾-4
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I0KCN29MUCJ9CnUptlwBK4Nr-NZZUNh0bQj5aXxKrDY
+    short-id: 0b03cf9a
+  server: aws-link28.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国圣何塞07 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: CQqGVFQ65FCLJsqx2xb0RkfjZ6veJNaCsqazSYVvfgQ
+    short-id: d574526d
+  server: pq.us07.yydjc.top
+  servername: www.mi.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- name: 香港-US
+  network: tcp
+  port: 18082
+  server: 149.88.87.26
+  servername: www.cloudfront.net
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: false
+  uuid: ce9f4702-9c27-404f-92b5-9da2cff0719e
+- alterId: 0
+  cipher: auto
+  client-fingerprint: safari
+  encryption: none
+  name: 香港-4
+  network: ws
+  port: 443
+  server: cf.yfjc.sbs
+  servername: smsreuqvaq7vthx9.fyzwbnxfyce1rpgi.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: a4adf959-f282-471e-aa6d-d02146171a74
+  ws-opts:
+    headers:
+      Host: smsreuqvaq7vthx9.fyzwbnxfyce1rpgi.xyz
+    path: /upload
 - alpn:
   - h2
   - http/1.1
@@ -110,3 +558,805 @@
   sni: www.apple.com
   type: trojan
   udp: true
+- alpn:
+  - http/1.1
+  name: 🇺🇸 [电信优选-低丢包] VLESS-WS-2053
+  network: ws
+  port: 2053
+  server: 104.17.160.1
+  servername: 3xui.294050.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  ws-opts:
+    headers:
+      Host: 3xui.294050.xyz
+    path: /8zcqr5rkr9
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 香港-7
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TF960L2RQcljFhnd6GKHRO82TGpefFLT25BY-KSuwxA
+    short-id: c8660f6e
+  server: aws-link1.lxyun.xyz
+  servername: fastcdn.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: YG-HK-Reality
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _eQNKUWz77ZsZn6zM-IbTljvSbKPhlAvUo9_QEfWwTQ
+    short-id: e980c946d81d634f
+  server: 103.116.246.247
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 57b6af64-deb6-4f83-9ce2-c9fc42b986e1
+- alpn:
+  - http/1.1
+  name: 🇺🇸 [电信优选-Anycast] VLESS-WS-2053
+  network: ws
+  port: 2053
+  server: 172.67.172.80
+  servername: 3xui.294050.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  ws-opts:
+    headers:
+      Host: 3xui.294050.xyz
+    path: /8zcqr5rkr9
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 香港-8
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ypy2n5s98wb2NQfVnOG_nvyXk329g_PAZCTerKcMi28
+    short-id: 6afd82c0
+  server: aws-link2.lxyun.xyz
+  servername: fastcdn.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国洛杉矶08 | 三网推荐
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: VFG2L-3i30fQZg3wd0DF6dEGdaT27S-PKpuYu7Hp8xU
+    short-id: fd26d49a
+  server: 203.10.96.138
+  servername: cdn-dynmedia-1.microsoft.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+- client-fingerprint: chrome
+  name: 🌐 NODE176-JP-CDN-全局优选
+  network: ws
+  port: 2053
+  server: vip.cfwong.website
+  servername: node176.wynhub.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3780d43-dc48-4e14-9f68-e39de8566b8d
+  ws-opts:
+    headers:
+      Host: node176.wynhub.com
+    path: /cdn-ws-path
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 新加坡-4
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: w7AGIp_u4slcX3JotLyiuaT05lawuzU3f1eL88RI53c
+    short-id: 1d77a374
+  server: aws-link7.lxyun.xyz
+  servername: fastcdn.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🌐 NODE176-1-HK-V6-Reality
+  network: tcp
+  port: 38292
+  reality-opts:
+    public-key: metHTYFUaJ8DGr88q5RnvnvT2u3Kfq4Jc7RsgWao-3E
+    short-id: fd7a
+  server: 2a0e:97c0:3f0:1::60b
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3780d43-dc48-4e14-9f68-e39de8566b8d
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 新加坡-5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: vDrdqD70aoQOIU5P5UU-h2h9wCu_tEOD4pGu8NOGvzA
+    short-id: 55c73a28
+  server: aws-link8.lxyun.xyz
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- fingerprint: a52eee8669d92360a913a3fc101157e2bdc182947a377831abbccc31928decce
+  mport: 60000-65530
+  name: 日本-27
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 60000
+  ports: 60000-65530
+  server: aws-linkhy18.lxyun.xyz
+  skip-cert-verify: true
+  sni: bilibili-jp4.biliimg.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🌐 NODE176-2-HK-V6-Reality
+  network: tcp
+  port: 58295
+  reality-opts:
+    public-key: RhgduSTiiFGFWi9_dtcRHQByW8gulwQ4w5amwpwLlSs
+    short-id: fd7a
+  server: 2404:3881:106:202e::1
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3780d43-dc48-4e14-9f68-e39de8566b8d
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 新加坡-6
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ncsES25G1Nj31aY0kdaNrooqQOqqqaHLk8zbF2b4BGw
+    short-id: bef8fff6
+  server: aws-link9.lxyun.xyz
+  servername: iosapps.itunes.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- fingerprint: a52eee8669d92360a913a3fc101157e2bdc182947a377831abbccc31928decce
+  mport: 60000-65530
+  name: 日本-26
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 60000
+  ports: 60000-65530
+  server: aws-linkhy17.lxyun.xyz
+  skip-cert-verify: true
+  sni: bilibili-jp3.biliimg.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 新加坡-8
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: wXayfckurSM2zWeis7OAL_QVGm9wBLr0WYp2zFtJFAE
+    short-id: c7487aeb
+  server: aws-link31.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 香港-9
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ux5T2jsYXnAMuf4eILTucbcX1xd1OwocOEkYetmUyAs
+    short-id: 3206e665
+  server: aws-link3.lxyun.xyz
+  servername: www.lamer.com.hk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美西-VLESS-IPv6 (移动专享)
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: avFlvYlvO78WCYqCOKfGMIMrJztGHyBGIk7NAe0R-04
+    short-id: ''
+  server: 2607:9d00:2000:279::4556:4830
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 新加坡-7
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: NQboj96aHW_domplSIfIBqJpAnNN8rZokNYa-W-NdAo
+    short-id: fa6fb544
+  server: aws-link30.lxyun.xyz
+  servername: www.lamer.com.hk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 香港-10
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: wlh6mFICApoUIVqqQRBbS7o5X3sveqUJCRc54bH0XSg
+    short-id: a31b59fe
+  server: aws-link4.lxyun.xyz
+  servername: www.lamer.com.hk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美西-VLESS-IPv4 (电信联通)
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: avFlvYlvO78WCYqCOKfGMIMrJztGHyBGIk7NAe0R-04
+    short-id: ''
+  server: 198.44.84.50
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 香港-11
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: HfZeg7YPEWJMQKBXctbNZBuBAk1CW98FoJ7AEyCEdQQ
+    short-id: a49232a7
+  server: aws-link5.lxyun.xyz
+  servername: fastcdn.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: tokyo-reality
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: s14PxVcIpyPxQ4O_V3kHDXAxUUhPtPPIm0ktKPtK6Cw
+    short-id: 1b635cc1711f5a38
+  server: 20.243.210.60
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5180ad65-f973-4955-a5c3-881cd187d8aa
+- client-fingerprint: chrome
+  name: 新加坡-9
+  network: ws
+  port: 443
+  server: cfyes.7770008.xyz
+  servername: lx-sg1.7770006.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  ws-opts:
+    headers:
+      Host: lx-sg1.7770006.xyz
+    path: /liangxin/sg1
+- alpn:
+  - h3
+  name: US DMIT WARP
+  password: c832afa654c5468d9a3242b31251e668c1cc22ee10b9676f
+  port: 443
+  server: proxy.tonyaeth.top
+  skip-cert-verify: false
+  sni: proxy.tonyaeth.top
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: land-vpn-jp
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DqEPwj6HIziAg0m93FU-rVoMviF8lw7k-BfoHgkcyzY
+    short-id: 7562a42b2501926f
+  server: 36.50.84.218
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 166aff95-86a1-4000-a5ac-ddcd8920c277
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 美西-Hy2-IPv6 (移动专享)
+  password: cbqd5kfenXMJ1Rol
+  port: 443
+  server: 2607:9d00:2000:279::4556:4830
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+  udp: true
+- name: 韩国-直连
+  network: tcp
+  port: 60632
+  server: 3.39.120.62
+  servername: www.cloudfront.net
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: false
+  uuid: a9f7ee10-0197-4200-bebc-ad2365c7a848
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 美西-Hy2-IPv4 (电信联通)
+  password: cbqd5kfenXMJ1Rol
+  port: 443
+  server: 198.44.84.50
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+  udp: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 日本-4
+  network: tcp
+  port: 7397
+  reality-opts:
+    public-key: alA-RnK0ssRMoKgDFmr4JndXCCojboQ-chXF5Xgvy0M
+    short-id: 1b1e8a3dccc86ccd
+  server: cdn-jp-hr5k.domestic.nowhere-backend.xyz
+  servername: www.apple.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: a4adf959-f282-471e-aa6d-d02146171a74
+- fingerprint: 95b89cf256ca58006f8d2f090bc8a6ca89b385f424852e82b59f2af384b142d7
+  mport: 60000-65530
+  name: 日本-25
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 60000
+  ports: 60000-65530
+  server: aws-linkhy16.lxyun.xyz
+  skip-cert-verify: true
+  sni: bilibili-jp2.biliimg.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: safari
+  name: 日本-9
+  network: ws
+  port: 443
+  server: cfyes.7770006.xyz
+  servername: jp1-lx.7770006.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  ws-opts:
+    headers:
+      Host: jp1-lx.7770006.xyz
+    path: /liangxin/data/jp
+- name: 香港入口
+  network: tcp
+  port: 443
+  server: 68.64.180.69
+  servername: 68.64.180.69
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8303a63b-b032-4ac7-8e4c-1a1a1d410883
+- name: Azure-KR-Hysteria2
+  password: 985dbbb0cd78a7171bbdf129ccebb79d
+  port: 443
+  server: 4.230.29.162
+  skip-cert-verify: true
+  sni: www.samsung.com
+  type: hysteria2
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 日本-12
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: AYnt6YQxdEGfpWjo25H9ZvgPp_WxRbGWSkaptwTZJ3M
+    short-id: 131baaed
+  server: aws-link13.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- name: HK-Trojan
+  password: Hk@i_AR9skq8BOYOF0V
+  port: 2087
+  server: 107.149.93.190
+  skip-cert-verify: true
+  sni: hk.clicli.one
+  type: trojan
+- alpn:
+  - h3
+  name: Smart Routing
+  password: 2dc2ce6b6a9741ceaa2041a8934baa6048f182578cf661a7
+  port: 443
+  server: proxy.tonyaeth.top
+  skip-cert-verify: false
+  sni: proxy.tonyaeth.top
+  type: hysteria2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 日本-13
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -nx1roqVG90gja9-412UcxR7tqdtdKqxuSHsSh03wm4
+    short-id: 93d482c0
+  server: aws-link14.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 香港-A | VLESS · 剩7G
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8iu08S8N0UWJQuKouw7qIaqQxZUp2bXfonzEVVBN1SI
+    short-id: d996de10
+  server: 120.25.170.107
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66a462e9-4eea-4272-97dd-c66df1377173
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 日本-15
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QE5l0RUqs4OsH3j3u_xHm06-4NlILmQivZUJqiEx11o
+    short-id: 6314e825
+  server: aws-link20.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- fingerprint: 58f2df9e444565f71bcdf624069d51ded4d699b648d59f1bf197e9aac859b9bc
+  name: 美国-32
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 443
+  server: lxyus2.777078.xyz
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 日本-16
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: dLmUAqcdy4Z7iucApd9zjOhkXTjl-xt_eHumShIYW0c
+    short-id: ba826a54
+  server: aws-link23.lxyun.xyz
+  servername: download-porter.hoyoverse.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f966f65-85af-4aec-b63c-a8ea635579e6
+- fingerprint: 4df742862fb9f529f841048ff99a914ae2ce83cbfa13ccf15618f72bc32f2650
+  name: 美国-34
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 443
+  server: lxyus4.777078.xyz
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 Zouter-HK-IPv6-1
+  port: 443
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+  server: 2a0e:97c0:3f0:1::1f93
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+- name: Azure_TCP_2082_Backup
+  network: tcp
+  port: 2082
+  server: 85.211.180.123
+  tls: false
+  type: vless
+  udp: true
+  uuid: bc26830c-4ef2-44a4-a929-d7ab0ad633ee
+- fingerprint: ee961590f9558c24cef02e44d1f54e9cd21fc929ae627f2e18fe5b3d67ca5561
+  name: 美国-29
+  password: 9f966f65-85af-4aec-b63c-a8ea635579e6
+  port: 443
+  server: lxyus3.777078.xyz
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  type: hysteria2
+  udp: true
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🛟 故障转移
+  - 🇸🇬AWS新加坡05 | 电信移动联通推荐
+  - 🇯🇵AWS日本01 | 电信移动联通推荐
+  - 🇯🇵日本东京01-0.1倍 | 电信联通推荐
+  - 🌐 NODE176-JP-CDN-电信联通优选
+  - 🇸🇬AWS新加坡02 | 电信移动联通推荐
+  - 🇸🇬AWS新加坡01 | 电信移动联通推荐
+  - 🌐 NODE176-JP-CDN-移动优选-01
+  - 🇸🇬AWS新加坡04 | 电信移动联通推荐
+  - 🇯🇵AWS日本02 | 电信移动联通推荐
+  - 🇭🇰香港高速03|BGP|CMCU
+  - 🇯🇵AWS日本03 | 电信移动联通推荐
+  - 🇯🇵AWS日本04 | 电信移动联通推荐
+  - 🇸🇬新加坡高速01|BGP|CTCUCM
+  - 🇯🇵AWS日本05 | 电信移动联通推荐
+  - 🇸🇬新加坡高速02|BGP|CTCUCM
+  - 🇯🇵AWS日本06 | 电信移动联通推荐
+  - 🇸🇬新加坡高速03|BGP|CTCUCM
+  - 🇯🇵AWS日本07 | 电信移动联通推荐
+  - 🇸🇬新加坡高速04|BGP|CTCUCM
+  - 🇯🇵AWS日本08 | 电信移动联通推荐
+  - SG-移动专用-WS8443
+  - 🇺🇸美国圣何塞03 | 三网推荐
+  - 🇯🇵AWS日本09 | 电信移动联通推荐
+  - 🇺🇸美国圣何塞04 | 三网推荐
+  - 🇯🇵AWS日本10 | 电信移动联通推荐
+  - 🇺🇸美国圣何塞02 | 三网推荐
+  - 🇯🇵日本高速01|BGP|CUCM
+  - 🇺🇸美国圣何塞06 | 三网推荐
+  - 🇯🇵日本高速02|BGP|CUCM
+  - 🇺🇸美国圣何塞01 | 三网推荐
+  - 🇯🇵日本高速03|BGP|CUCM
+  - 🇺🇸美国圣何塞05 | 三网推荐
+  - 🇯🇵日本高速04|BGP|CUCM
+  - 台湾-4
+  - 🇺🇸美国圣何塞07 | 三网推荐
+  - 香港-US
+  - 香港-4
+  - 🇺🇸 搬瓦工-gRPC全网通 (主力推荐)
+  - 🇺🇸 [电信优选-低丢包] VLESS-WS-2053
+  - 香港-7
+  - YG-HK-Reality
+  - 🇺🇸 [电信优选-Anycast] VLESS-WS-2053
+  - 香港-8
+  - 🇺🇸美国洛杉矶08 | 三网推荐
+  - 🌐 NODE176-JP-CDN-全局优选
+  - 新加坡-4
+  - 🌐 NODE176-1-HK-V6-Reality
+  - 新加坡-5
+  - 日本-27
+  - 🌐 NODE176-2-HK-V6-Reality
+  - 新加坡-6
+  - 日本-26
+  - 新加坡-8
+  - 香港-9
+  - 美西-VLESS-IPv6 (移动专享)
+  - 新加坡-7
+  - 香港-10
+  - 美西-VLESS-IPv4 (电信联通)
+  - 香港-11
+  - tokyo-reality
+  - 新加坡-9
+  - US DMIT WARP
+  - land-vpn-jp
+  - 美西-Hy2-IPv6 (移动专享)
+  - 韩国-直连
+  - 美西-Hy2-IPv4 (电信联通)
+  - 日本-4
+  - 日本-25
+  - 日本-9
+  - 香港入口
+  - Azure-KR-Hysteria2
+  - 日本-12
+  - HK-Trojan
+  - Smart Routing
+  - 日本-13
+  - 香港-A | VLESS · 剩7G
+  - 日本-15
+  - 美国-32
+  - 日本-16
+  - 美国-34
+  - 🇭🇰 Zouter-HK-IPv6-1
+  - Azure_TCP_2082_Backup
+  - 美国-29
+  - DIRECT
+- proxies: &id001
+  - 🇸🇬AWS新加坡05 | 电信移动联通推荐
+  - 🇯🇵AWS日本01 | 电信移动联通推荐
+  - 🇯🇵日本东京01-0.1倍 | 电信联通推荐
+  - 🌐 NODE176-JP-CDN-电信联通优选
+  - 🇸🇬AWS新加坡02 | 电信移动联通推荐
+  - 🇸🇬AWS新加坡01 | 电信移动联通推荐
+  - 🌐 NODE176-JP-CDN-移动优选-01
+  - 🇸🇬AWS新加坡04 | 电信移动联通推荐
+  - 🇯🇵AWS日本02 | 电信移动联通推荐
+  - 🇭🇰香港高速03|BGP|CMCU
+  - 🇯🇵AWS日本03 | 电信移动联通推荐
+  - 🇯🇵AWS日本04 | 电信移动联通推荐
+  - 🇸🇬新加坡高速01|BGP|CTCUCM
+  - 🇯🇵AWS日本05 | 电信移动联通推荐
+  - 🇸🇬新加坡高速02|BGP|CTCUCM
+  - 🇯🇵AWS日本06 | 电信移动联通推荐
+  - 🇸🇬新加坡高速03|BGP|CTCUCM
+  - 🇯🇵AWS日本07 | 电信移动联通推荐
+  - 🇸🇬新加坡高速04|BGP|CTCUCM
+  - 🇯🇵AWS日本08 | 电信移动联通推荐
+  - SG-移动专用-WS8443
+  - 🇺🇸美国圣何塞03 | 三网推荐
+  - 🇯🇵AWS日本09 | 电信移动联通推荐
+  - 🇺🇸美国圣何塞04 | 三网推荐
+  - 🇯🇵AWS日本10 | 电信移动联通推荐
+  - 🇺🇸美国圣何塞02 | 三网推荐
+  - 🇯🇵日本高速01|BGP|CUCM
+  - 🇺🇸美国圣何塞06 | 三网推荐
+  - 🇯🇵日本高速02|BGP|CUCM
+  - 🇺🇸美国圣何塞01 | 三网推荐
+  - 🇯🇵日本高速03|BGP|CUCM
+  - 🇺🇸美国圣何塞05 | 三网推荐
+  - 🇯🇵日本高速04|BGP|CUCM
+  - 台湾-4
+  - 🇺🇸美国圣何塞07 | 三网推荐
+  - 香港-US
+  - 香港-4
+  - 🇺🇸 搬瓦工-gRPC全网通 (主力推荐)
+  - 🇺🇸 [电信优选-低丢包] VLESS-WS-2053
+  - 香港-7
+  - YG-HK-Reality
+  - 🇺🇸 [电信优选-Anycast] VLESS-WS-2053
+  - 香港-8
+  - 🇺🇸美国洛杉矶08 | 三网推荐
+  - 🌐 NODE176-JP-CDN-全局优选
+  - 新加坡-4
+  - 🌐 NODE176-1-HK-V6-Reality
+  - 新加坡-5
+  - 日本-27
+  - 🌐 NODE176-2-HK-V6-Reality
+  - 新加坡-6
+  - 日本-26
+  - 新加坡-8
+  - 香港-9
+  - 美西-VLESS-IPv6 (移动专享)
+  - 新加坡-7
+  - 香港-10
+  - 美西-VLESS-IPv4 (电信联通)
+  - 香港-11
+  - tokyo-reality
+  - 新加坡-9
+  - US DMIT WARP
+  - land-vpn-jp
+  - 美西-Hy2-IPv6 (移动专享)
+  - 韩国-直连
+  - 美西-Hy2-IPv4 (电信联通)
+  - 日本-4
+  - 日本-25
+  - 日本-9
+  - 香港入口
+  - Azure-KR-Hysteria2
+  - 日本-12
+  - HK-Trojan
+  - Smart Routing
+  - 日本-13
+  - 香港-A | VLESS · 剩7G
+  - 日本-15
+  - 美国-32
+  - 日本-16
+  - 美国-34
+  - 🇭🇰 Zouter-HK-IPv6-1
+  - Azure_TCP_2082_Backup
+  - 美国-29
+  url: https://www.gstatic.com/generate_204
+  interval: 600
+  timeout: 5000
+  lazy: true
+  name: ♻️ 自动选择
+  type: url-test
+  tolerance: 80
+- proxies: *id001
+  url: https://www.gstatic.com/generate_204
+  interval: 600
+  timeout: 5000
+  lazy: true
+  name: 🛟 故障转移
+  type: fallback
+rule-providers:
+  cn-domain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml
+    path: ./ruleset/cn-domain.yaml
+    interval: 86400
+    proxy: 🚀 节点选择
+  cn-ip:
+    type: http
+    behavior: ipcidr
+    format: yaml
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml
+    path: ./ruleset/cn-ip.yaml
+    interval: 86400
+    proxy: 🚀 节点选择
+rules:
+- DOMAIN-SUFFIX,local,DIRECT
+- DOMAIN-SUFFIX,lan,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- DOMAIN-SUFFIX,cn,DIRECT
+- RULE-SET,cn-domain,DIRECT
+- RULE-SET,cn-ip,DIRECT
+- MATCH,🚀 节点选择
