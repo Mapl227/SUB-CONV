@@ -7,21 +7,21 @@ proxies:
   cipher: aes-128-gcm
   password: bKgENdAl@8Zx3lAc-HK-DIRECT-20260624
   udp: true
-- name: 🇺🇸 美国 02
+- name: 🇺🇸 美国 20
   type: vless
-  server: downloadcfpro.xn--ghq880n3na965a.com
-  port: 443
-  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
-  network: ws
-  udp: true
+  server: 154.19.184.86
+  port: 80
+  uuid: 8f8197b8-23c6-4ca8-8943-e237914be216
+  network: tcp
   tls: true
-  servername: sg1p1.xn--ghq880n3na965a.com
-  client-fingerprint: ios
-  skip-cert-verify: false
-  ws-opts:
-    path: /pq/sg1
-    headers:
-      Host: sg1p1.xn--ghq880n3na965a.com
+  udp: true
+  flow: xtls-rprx-vision
+  servername: clash.issc.group
+  reality-opts:
+    public-key: yuSDU7PkfnoLpimYI07mrOV3ofp3cCysceuBet-f6m0
+    short-id: 6501
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
 - name: 🇰🇷 韩国 02
   type: trojan
   server: 116.204.169.174
