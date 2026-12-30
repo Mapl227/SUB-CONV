@@ -1,19 +1,49 @@
 mode: rule
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港-A | VLESS · 剩7G
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8iu08S8N0UWJQuKouw7qIaqQxZUp2bXfonzEVVBN1SI
-    short-id: d996de10
-  server: 120.25.170.107
-  servername: www.apple.com
-  tls: true
-  type: vless
+- name: 🇭🇰 香港 01
+  type: ss
+  server: 177.201.225.138
+  port: 25443
+  cipher: aes-128-gcm
+  password: bKgENdAl@8Zx3lAc-HK-DIRECT-20260624
   udp: true
-  uuid: 66a462e9-4eea-4272-97dd-c66df1377173
+- name: 🇺🇸 美国 02
+  type: vless
+  server: downloadcfpro.xn--ghq880n3na965a.com
+  port: 443
+  uuid: ada4f66b-f40b-423c-a70d-85a452e6daa2
+  network: ws
+  udp: true
+  tls: true
+  servername: sg1p1.xn--ghq880n3na965a.com
+  client-fingerprint: ios
+  skip-cert-verify: false
+  ws-opts:
+    path: /pq/sg1
+    headers:
+      Host: sg1p1.xn--ghq880n3na965a.com
+- name: 🇰🇷 韩国 02
+  type: trojan
+  server: 116.204.169.174
+  port: 9444
+  password: 210a43b4-e35a-4f50-96d3-75850a0c6121
+  udp: true
+  skip-cert-verify: false
+  sni: 116.204.169.174
+  client-fingerprint: chrome
+  network: tcp
+- name: 🇷🇺 俄罗斯 02
+  type: vless
+  server: 94.102.88.75
+  port: 39443
+  uuid: f0203a46-3429-40bd-a0f8-bf0a4f86a2b8
+  tls: true
+  servername: gateway.icloud.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: XGxWHE4pZMyyRYzM3PvlUeaMsEFbwQN1NkugL_De2jc
+    short-id: a20d3ed244c76426
 - name: 香港入口
   network: tcp
   port: 443
@@ -48,22 +78,6 @@ proxies:
   uuid: 5180ad65-f973-4955-a5c3-881cd187d8aa
 - alpn:
   - h3
-  name: Smart Routing
-  password: 2dc2ce6b6a9741ceaa2041a8934baa6048f182578cf661a7
-  port: 443
-  server: proxy.tonyaeth.top
-  skip-cert-verify: false
-  sni: proxy.tonyaeth.top
-  type: hysteria2
-- name: Azure-KR-Hysteria2
-  password: 985dbbb0cd78a7171bbdf129ccebb79d
-  port: 443
-  server: 4.230.29.162
-  skip-cert-verify: true
-  sni: www.samsung.com
-  type: hysteria2
-- alpn:
-  - h3
   client-fingerprint: chrome
   name: 美西-Hy2-IPv4 (电信联通)
   password: cbqd5kfenXMJ1Rol
@@ -88,15 +102,6 @@ proxies:
   udp: true
   uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
 - alpn:
-  - h3
-  name: US DMIT WARP
-  password: c832afa654c5468d9a3242b31251e668c1cc22ee10b9676f
-  port: 443
-  server: proxy.tonyaeth.top
-  skip-cert-verify: false
-  sni: proxy.tonyaeth.top
-  type: hysteria2
-- alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
@@ -118,10 +123,10 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - 🛟 故障转移
-  - 香港-A | VLESS · 剩7G
+  - 香港入口
   - DIRECT
 - proxies: &id001
-  - 香港-A | VLESS · 剩7G
+  - 香港入口
   url: https://www.gstatic.com/generate_204
   interval: 600
   timeout: 5000
